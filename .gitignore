@@ -1,0 +1,16 @@
+# Python Virtual Environment
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Directory for generated audio output
+output/
+
+# Editor/IDE configuration
+.idea/
+.vscode/
+*.swp

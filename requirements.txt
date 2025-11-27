@@ -1,0 +1,28 @@
+# PyTorch TTS with Kokoro 82M - Dependencies
+# Python 3.11.11
+
+# Core ML Framework
+# PyTorch with CUDA 12.8 support for RTX 3060
+torch==2.9.1
+
+# TTS Model and Pipeline
+# Includes misaki (multilingual G2P) as dependency
+kokoro==0.9.4
+
+# Audio I/O
+soundfile==0.13.1
+
+# Audio Playback (for stdin mode)
+sounddevice==0.5.1
+
+# Numerical operations
+# (Usually included with torch, but explicit for clarity)
+numpy>=1.24.0,<2.0.0
+
+# Note: System-level dependencies (install via pacman on Arch Linux):
+# - espeak-ng (phoneme backend for misaki/kokoro)
+# - alsa-utils (provides aplay for audio fallback)
+# - CUDA 12.8 toolkit and drivers (for GPU acceleration)
+#
+# Install system dependencies:
+#   sudo pacman -S espeak-ng alsa-utils
